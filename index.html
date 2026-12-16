@@ -4,92 +4,264 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>دنیای مامان من 💗</title>
+<title>دنیای مامان من</title>
+
 <style>
 *{box-sizing:border-box}
+html{scroll-behavior:smooth}
+
 body{
 margin:0;
 font-family:Tahoma,sans-serif;
-background:linear-gradient(135deg,#fff0f5,#ffe0eb);
-color:#9b4568;
+color:#87415f;
 text-align:center;
+background:linear-gradient(135deg,#fff5fa,#fbd5e5,#fff0f6);
+overflow-x:hidden;
 }
-header{padding:55px 15px 30px}
-h1{font-size:35px;color:#d64f87}
-nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:12px}
+
+header{
+padding:75px 15px 55px;
+background:linear-gradient(135deg,#f8a9ca,#e96eaa);
+color:white;
+border-radius:0 0 55px 55px;
+box-shadow:0 12px 30px #d77da8;
+}
+
+header h1{
+font-size:38px;
+text-shadow:2px 4px 8px #a83e70;
+}
+
+header p{font-size:17px}
+
+nav{
+position:sticky;
+top:0;
+z-index:5;
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+gap:10px;
+padding:15px;
+background:#fff9fcdd;
+backdrop-filter:blur(10px);
+}
+
 nav a{
-background:#fff;color:#d64f87;padding:12px 17px;
-border-radius:25px;text-decoration:none;
-box-shadow:0 3px 10px #e9b5ca;
+text-decoration:none;
+color:#c34e83;
+background:white;
+padding:12px 17px;
+border-radius:30px;
+box-shadow:0 5px 12px #e8b3cb;
+font-weight:bold;
 }
+
 section{
-background:white;margin:25px auto;padding:30px 20px;
-width:90%;max-width:650px;border-radius:25px;
-box-shadow:0 5px 20px #edc2d3;
+width:90%;
+max-width:680px;
+margin:35px auto;
+padding:35px 22px;
+background:linear-gradient(145deg,#fff,#fff0f6);
+border-radius:30px;
+box-shadow:10px 10px 25px #e5b3ca,
+-8px -8px 22px #ffffff;
+border:1px solid white;
 }
-h2{color:#d64f87}
+
+h2{color:#d64e8a;font-size:25px}
+p{line-height:2;font-size:16px}
+
+.flower{
+font-size:48px;
+filter:drop-shadow(2px 5px 5px #d58aaa);
+}
+
+.card{
+background:white;
+margin:14px 0;
+padding:17px;
+border-radius:20px;
+box-shadow:0 7px 16px #ecc3d5;
+border-right:5px solid #ee8db5;
+}
+
 button{
-background:#e76b9c;color:white;border:0;
-padding:14px 25px;border-radius:25px;
-font-size:16px;cursor:pointer;
+border:0;
+color:white;
+font-size:17px;
+font-weight:bold;
+padding:16px 27px;
+border-radius:30px;
+cursor:pointer;
+background:linear-gradient(135deg,#fa9bc2,#d94e8c);
+box-shadow:0 7px 0 #b83d76,0 12px 22px #eab4cd;
+transition:.2s;
 }
-#secret{display:none;margin-top:20px;line-height:2}
-.flower{font-size:45px}
-footer{padding:30px;color:#bd668b}
+
+button:active{
+transform:translateY(5px);
+box-shadow:0 2px 0 #b83d76;
+}
+
+#secret{
+display:none;
+margin-top:25px;
+}
+
+footer{
+padding:35px;
+color:#c04c83;
+}
+
+/* بارش گلبرگ های صورتی */
+#petals{
+position:fixed;
+inset:0;
+overflow:hidden;
+pointer-events:none;
+z-index:20;
+}
+
+.petal{
+position:absolute;
+top:-30px;
+width:13px;
+height:19px;
+border-radius:100% 0 100% 0;
+background:linear-gradient(135deg,#fff0f6,#ffb5d1,#ed78a8);
+box-shadow:
+inset 2px 2px 4px #fff5fa,
+0 3px 8px #d986aa55;
+opacity:.8;
+animation:petalFall linear forwards;
+}
+
+@keyframes petalFall{
+0%{
+transform:translate3d(0,-30px,0) rotate(0deg);
+}
+25%{
+transform:translate3d(35px,25vh,0) rotate(100deg);
+}
+50%{
+transform:translate3d(-25px,50vh,0) rotate(220deg);
+}
+75%{
+transform:translate3d(30px,75vh,0) rotate(300deg);
+}
+100%{
+transform:translate3d(-20px,110vh,0) rotate(450deg);
+opacity:0;
+}
+}
+
+@media(max-width:500px){
+header h1{font-size:30px}
+section{padding:27px 16px}
+}
 </style>
 </head>
+
 <body>
 
-<header>
+<div id="petals"></div>
+
+<header id="home">
 <div class="flower">🌷💗🌷</div>
 <h1>دنیای مامان من</h1>
-<p>قشنگ‌ترین آدم دنیای من، مامانمه ❤️</p>
+<p>به زیباترین دنیای عشق خوش اومدی</p>
 </header>
 
 <nav>
-<a href="#home">خانه</a>
-<a href="#letter">نامه مامان</a>
-<a href="#why">چرا خاصی؟</a>
-<a href="#surprise">سورپرایز</a>
+<a href="#home">🏡 خانه</a>
+<a href="#letter">💌 نامه من</a>
+<a href="#why">🌸 ویژگی‌ها</a>
+<a href="#surprise">🎁 سورپرایز</a>
 </nav>
 
-<section id="home">
-<h2>به دنیای مامان خوش اومدی</h2>
-<p>اینجا یه دنیای کوچیکه که با عشق برای تو ساخته شده.</p>
-<div class="flower">🌸🌸🌸</div>
+<section>
+<div class="flower">🌹</div>
+<h2>خوش اومدی مامان قشنگم</h2>
+<p>
+این دنیای کوچولو فقط برای تو ساخته شده؛
+چون تو خاص‌ترین آدم زندگی منی.
+</p>
 </section>
 
 <section id="letter">
-<h2>💌 نامه‌ای برای مامان</h2>
-<p>مامان قشنگم،</p>
-<p>ممنونم برای تمام مهربونی‌هات، برای تمام لبخندها و برای اینکه همیشه با عشق کنارمی.</p>
-<p>دوستت دارم بیشتر از چیزی که بشه با کلمه‌ها گفت.</p>
+<h2>💌 یک نامه از ته قلبم</h2>
+<div class="card">
+<p>مامان مهربونم،</p>
+<p>
+ممنونم که با مهربونی و عشقت
+دنیای من رو قشنگ‌تر می‌کنی.
+</p>
+<p>
+بودنت بزرگ‌ترین دلگرمی منه.
+دوستت دارم، بیشتر از تمام ستاره‌های آسمون.
+</p>
+</div>
 </section>
 
 <section id="why">
-<h2>چرا مامانم خاصه؟</h2>
-<p>💗 چون مهربون‌ترین قلب دنیا رو داره.</p>
-<p>🌷 چون حضورش خونه رو قشنگ‌تر می‌کنه.</p>
-<p>✨ چون همیشه برام ارزشمنده.</p>
-<p>❤️ چون فقط یک مامان مثل خودش وجود داره.</p>
+<h2>چرا مامانم بی‌نظیره؟</h2>
+<div class="card">💗 قلب مهربون و دوست‌داشتنی</div>
+<div class="card">🌷 لبخندی که دنیا رو قشنگ می‌کنه</div>
+<div class="card">✨ حضوری که آرامش می‌ده</div>
+<div class="card">❤️ عشقی که هیچ‌وقت تموم نمی‌شه</div>
 </section>
 
 <section id="surprise">
-<h2>🎁 یه سورپرایز کوچولو</h2>
-<p>برای دیدن پیام مخفی کلیک کن!</p>
-<button onclick="document.getElementById('secret').style.display='block'">
-باز کردن سورپرایز 💝
+<div class="flower">🎁</div>
+<h2>یک سورپرایز مخصوص تو</h2>
+<p>مامان! روی دکمه بزن تا هدیه مخفیت رو ببینی.</p>
+
+<button onclick="
+document.getElementById('secret').style.display='block';
+this.innerText='سورپرایز باز شد 💗';
+">
+باز کردن هدیه
 </button>
-<div id="secret">
-<h2>مامان جونم دوستت دارم! ❤️</h2>
-<p>تو قشنگ‌ترین هدیه زندگی منی. همیشه شاد و سلامت باشی.</p>
-🌹🌹🌹
+
+<div id="secret" class="card">
+<div class="flower">💐💐💐</div>
+<h2>مامان جونم عاشقتم!</h2>
+<p>
+امیدوارم همیشه دلت شاد،
+لبت خندون و روزگارت پر از قشنگی باشه.
+</p>
+<p>با تمام عشق دنیا، از طرف فرزندت</p>
 </div>
 </section>
 
 <footer>
-ساخته شده با عشق برای بهترین مامان دنیا 💗
+ساخته شده با عشق برای بهترین مامان دنیا
 </footer>
+
+<script>
+const container=document.getElementById("petals");
+
+function createPetal(){
+const p=document.createElement("div");
+p.className="petal";
+
+p.style.left=Math.random()*100+"vw";
+p.style.width=(8+Math.random()*10)+"px";
+p.style.height=(12+Math.random()*12)+"px";
+
+const duration=7+Math.random()*7;
+p.style.animationDuration=duration+"s";
+
+container.appendChild(p);
+
+setTimeout(()=>{
+p.remove();
+},duration*1000);
+}
+
+setInterval(createPetal,350);
+</script>
 
 </body>
 </html>
