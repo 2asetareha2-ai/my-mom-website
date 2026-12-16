@@ -3,61 +3,93 @@
 <html lang="fa" dir="rtl">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>دنیای مامان من 💗</title>
 <style>
-body {
-  margin:0;
-  font-family:Tahoma,sans-serif;
-  background:linear-gradient(135deg,#fff,#ffe1ed);
-  color:#a64d73;
-  text-align:center;
+*{box-sizing:border-box}
+body{
+margin:0;
+font-family:Tahoma,sans-serif;
+background:linear-gradient(135deg,#fff0f5,#ffe0eb);
+color:#9b4568;
+text-align:center;
 }
-.card {
-  background:white;
-  max-width:650px;
-  margin:60px auto;
-  padding:35px 20px;
-  border-radius:30px;
-  box-shadow:0 10px 35px #e9b5ca;
-  width:85%;
+header{padding:55px 15px 30px}
+h1{font-size:35px;color:#d64f87}
+nav{display:flex;justify-content:center;flex-wrap:wrap;gap:10px;padding:12px}
+nav a{
+background:#fff;color:#d64f87;padding:12px 17px;
+border-radius:25px;text-decoration:none;
+box-shadow:0 3px 10px #e9b5ca;
 }
-h1 {color:#dc78a0;font-size:32px}
-p {line-height:2.2;font-size:18px}
-.flower {font-size:55px}
-button {
-  background:#e98bad;
-  color:white;
-  border:0;
-  padding:15px 25px;
-  border-radius:25px;
-  font-size:17px;
-  cursor:pointer;
+section{
+background:white;margin:25px auto;padding:30px 20px;
+width:90%;max-width:650px;border-radius:25px;
+box-shadow:0 5px 20px #edc2d3;
 }
-#message {
-  display:none;
-  margin-top:25px;
-  font-size:20px;
+h2{color:#d64f87}
+button{
+background:#e76b9c;color:white;border:0;
+padding:14px 25px;border-radius:25px;
+font-size:16px;cursor:pointer;
 }
+#secret{display:none;margin-top:20px;line-height:2}
+.flower{font-size:45px}
+footer{padding:30px;color:#bd668b}
 </style>
 </head>
 <body>
-<div class="card">
-  <div class="flower">🌷💗🌷</div>
-  <h1>دنیای مامان من</h1>
-  <p>
-    مامان عزیزم ❤️<br>
-    این دنیای کوچولو رو فقط برای تو ساختم،
-    چون تو قشنگ‌ترین قسمت دنیای منی.
-  </p>
-  <button onclick="document.getElementById('message').style.display='block'">
-    اینجا رو لمس کن مامان 💗
-  </button>
-  <div id="message">
-    دوستت دارم، بیشتر از تمام گل‌های دنیا! 🌸
-  </div>
-  <p>🌸 تو بهترین مامان دنیایی 🌸</p>
+
+<header>
+<div class="flower">🌷💗🌷</div>
+<h1>دنیای مامان من</h1>
+<p>قشنگ‌ترین آدم دنیای من، مامانمه ❤️</p>
+</header>
+
+<nav>
+<a href="#home">خانه</a>
+<a href="#letter">نامه مامان</a>
+<a href="#why">چرا خاصی؟</a>
+<a href="#surprise">سورپرایز</a>
+</nav>
+
+<section id="home">
+<h2>به دنیای مامان خوش اومدی</h2>
+<p>اینجا یه دنیای کوچیکه که با عشق برای تو ساخته شده.</p>
+<div class="flower">🌸🌸🌸</div>
+</section>
+
+<section id="letter">
+<h2>💌 نامه‌ای برای مامان</h2>
+<p>مامان قشنگم،</p>
+<p>ممنونم برای تمام مهربونی‌هات، برای تمام لبخندها و برای اینکه همیشه با عشق کنارمی.</p>
+<p>دوستت دارم بیشتر از چیزی که بشه با کلمه‌ها گفت.</p>
+</section>
+
+<section id="why">
+<h2>چرا مامانم خاصه؟</h2>
+<p>💗 چون مهربون‌ترین قلب دنیا رو داره.</p>
+<p>🌷 چون حضورش خونه رو قشنگ‌تر می‌کنه.</p>
+<p>✨ چون همیشه برام ارزشمنده.</p>
+<p>❤️ چون فقط یک مامان مثل خودش وجود داره.</p>
+</section>
+
+<section id="surprise">
+<h2>🎁 یه سورپرایز کوچولو</h2>
+<p>برای دیدن پیام مخفی کلیک کن!</p>
+<button onclick="document.getElementById('secret').style.display='block'">
+باز کردن سورپرایز 💝
+</button>
+<div id="secret">
+<h2>مامان جونم دوستت دارم! ❤️</h2>
+<p>تو قشنگ‌ترین هدیه زندگی منی. همیشه شاد و سلامت باشی.</p>
+🌹🌹🌹
 </div>
+</section>
+
+<footer>
+ساخته شده با عشق برای بهترین مامان دنیا 💗
+</footer>
+
 </body>
 </html>
-
